@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+
+# Local environment variables containing sensitive bot tokens
+.env
+
+# Local JSON attendance database generated during testing
+attendance.json
+
+# Operating system logs or temp files
+.DS_Store
+Thumbs.db

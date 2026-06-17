@@ -1,0 +1,17 @@
+{
+  "name": "qr-attendance-system",
+  "version": "1.0.0",
+  "description": "An automated QR-code based Telegram attendance bot for IITK students.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "jimp": "^0.16.13",
+    "jsqr": "^1.4.0",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
